@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fcefee;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background: #8e44ad;
+    color: white;
+    padding: 25px;
+}
+
+h2 {
+    color: #8e44ad;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 230px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px gray;
+}
+
+.card img,
+.card video {
+    width: 210px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+button {
+    background: #8e44ad;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6c3483;
+}
+
+input, select {
+    padding: 10px;
+    margin: 8px;
+}
+
+form {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+footer {
+    background: #8e44ad;
+    color: white;
+    padding: 15px;
+}

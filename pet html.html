@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PetHouse Adoption Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 PetHouse</h1>
+    <p>Every Pet Deserves a Loving Home!</p>
+</header>
+
+<h2>Meet Our Lovely Pets ❤️</h2>
+
+<!-- Filter Options -->
+<select id="animal" onchange="filter()">
+    <option value="all">All Animals</option>
+    <option value="Dog">Dogs</option>
+    <option value="Cat">Cats</option>
+    <option value="Rabbit">Rabbits</option>
+</select>
+
+<select id="age" onchange="filter()">
+    <option value="all">All Ages</option>
+    <option value="1">1 Year</option>
+    <option value="2">2 Years</option>
+    <option value="3">3 Years</option>
+</select>
+
+<!-- Pet Profiles -->
+<div class="container">
+
+    <div class="card" data-type="Dog" data-age="1">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400" alt="Max">
+        <h3>Max</h3>
+        <p>Animal: Dog</p>
+        <p>Age: 1 Year</p>
+        <button onclick="adopt('Max')">Adopt Me</button>
+    </div>
+
+    <div class="card" data-type="Cat" data-age="3">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Luna">
+        <h3>Luna</h3>
+        <p>Animal: Cat</p>
+        <p>Age: 3 Years</p>
+        <button onclick="adopt('Luna')">Adopt Me</button>
+    </div>
+
+    <div class="card" data-type="Rabbit" data-age="2">
+        <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400" alt="Snowy">
+        <h3>Snowy</h3>
+        <p>Animal: Rabbit</p>
+        <p>Age: 2 Years</p>
+        <button onclick="adopt('Snowy')">Adopt Me</button>
+    </div>
+
+    <div class="card" data-type="Dog" data-age="3">
+        <video controls>
+            <source src="pet.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+        <h3>Charlie</h3>
+        <p>Animal: Dog</p>
+        <p>Age: 3 Years</p>
+        <button onclick="adopt('Charlie')">Adopt Me</button>
+    </div>
+
+</div>
+
+<!-- Adoption Form -->
+<h2>Adoption Registration 🐾</h2>
+
+<form onsubmit="return validate()">
+
+    <input type="text" id="username" placeholder="Your Name" required><br>
+
+    <input type="email" id="email" placeholder="Email Address" required><br>
+
+    <input type="text" id="selectedPet" placeholder="Pet Name" required><br>
+
+    <input type="tel" id="phone" placeholder="10-digit Phone Number"
+           maxlength="10" required><br>
+
+    <button type="submit">Register Now</button>
+
+</form>
+
+<footer>
+    <p>PetHouse Adoption Center | Give Love, Get Love ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

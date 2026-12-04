@@ -1,0 +1,57 @@
+// Filter pets by type and age
+function filter() {
+
+    let type = document.getElementById("animal").value;
+    let age = document.getElementById("age").value;
+
+    let cards = document.getElementsByClassName("card");
+
+    for (let i = 0; i < cards.length; i++) {
+
+        let t = cards[i].getAttribute("data-type");
+        let a = cards[i].getAttribute("data-age");
+
+        if ((type == "all" || type == t) &&
+            (age == "all" || age == a)) {
+
+            cards[i].style.display = "block";
+
+        } else {
+
+            cards[i].style.display = "none";
+        }
+    }
+}
+
+// Select a pet for adoption
+function adopt(petName) {
+
+    document.getElementById("selectedPet").value = petName;
+
+    document.getElementById("username").focus();
+}
+
+// Validate adoption form
+function validate() {
+
+    let name = document.getElementById("username").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let pet = document.getElementById("selectedPet").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+
+    if (name == "" || email == "" || pet == "" || phone == "") {
+
+        alert("Please fill all the fields!");
+        return false;
+    }
+
+    if (phone.length != 10 || isNaN(phone)) {
+
+        alert("Enter a valid 10-digit phone number!");
+        return false;
+    }
+
+    alert("Thank you! Your adoption request has been submitted!");
+
+    return false;
+}
